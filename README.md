@@ -137,6 +137,52 @@ CholoSave uses a REST API for communication between frontend and backend.
 
 ---
 
+## 👨‍💻 Developers
+
+CholoSave was built as a **System Analysis & Design** course project by a dedicated team of two developers from Bangladesh.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/Nahin197.png" width="120" style="border-radius: 50%" alt="Nahin"/>
+      <br/>
+      <h3>Md. Khademul Islam Nahin</h3>
+      <p><strong>Full-Stack Developer</strong></p>
+      <p>Architected the core platform including group management, loan system, leaderboard,real-time group chat,forum .</p>
+      <br/>
+      <a href="https://github.com/Nahin197">
+        <img src="https://img.shields.io/badge/GitHub-Nahin197-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/Irfanuzzaman-Montasir.png" width="120" style="border-radius: 50%" alt="Irfan"/>
+      <br/>
+      <h3>Irfanuzzaman Montasir</h3>
+      <p><strong>Full-Stack Developer & Project Lead</strong></p>
+      <p>Developed key modules including group member dashboard, payment processing, withdrawal system, investment tracking.</p>
+      <br/>
+       <a href="https://github.com/Irfanuzzaman-Montasir">
+        <img src="https://img.shields.io/badge/GitHub-Irfan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+      </a>
+    </td>
+      </td>  
+       <br/>
+  <td align="center" width="50%">
+      <img src="https://github.com/imran-bhuiyan.png" width="120" style="border-radius: 50%" alt="Imran"/>
+      <br/>
+      <h3>Md. Abdullah Al Imran</h3>
+      <p><strong>Full-Stack Developer</strong></p>
+      <p>Admin Panel,Ai System</p>
+      <a href="https://github.com/imran-bhuiyan">
+        <img src="https://img.shields.io/badge/GitHub-Imran-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+---
+
 ## 🗣️ Feedback & Contributions
 
 We welcome feedback, feature requests, and contributions! Feel free to fork this repo, create a branch, and submit a pull request.
