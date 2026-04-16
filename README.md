@@ -105,9 +105,7 @@ CholoSave uses a REST API for communication between frontend and backend.
 
 ---
 
-## 📄 License
 
-This project is licensed under the [MIT License](LICENSE).
 
 ---
 
